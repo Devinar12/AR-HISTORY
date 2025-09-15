@@ -12,3 +12,4 @@ do
 done
 # kirim ke GitHub
 git push origin main
+comnit ke 4
